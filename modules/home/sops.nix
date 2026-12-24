@@ -2,19 +2,21 @@
   uberOS,
   host,
   inputs,
+  lib,
   ...
 }:
 let
-  inherit (uberOS) username hostname;
+  inherit (uberOS) username hostname sopsEnable;
 in
 {
+  sops = lib.mkIf (sopsEnable == true) {
+    defaultSopsFile = ./../../secrets/secrets.yaml;
+    age.sshKeyPaths = [ "/home/${username}/.ssh/id_ed25519" ];
+    secrets."syncthing/${hostname}/cert.pem" = { };
+    secrets."syncthing/${hostname}/key.pem" = { };
+    secrets.git = { };
+    secrets."gpg/${username}/signing" = { };
+  };
 
-  sops.defaultSopsFile = ./../../secrets/secrets.yaml;
-  #sops.defaultSopsFile = ./../../${hostname}/secrets/secrets.yaml;
-  sops.age.sshKeyPaths = [ "/home/${username}/.ssh/id_ed25519" ];
-  sops.secrets."syncthing/${hostname}/cert.pem" = { };
-  sops.secrets."syncthing/${hostname}/key.pem" = { };
-  sops.secrets.git = { };
-  sops.secrets."gpg/${username}/signing" = { };
   systemd.user.services.mbsync.Unit.After = [ "sops-nix.service" ];
 }

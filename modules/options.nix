@@ -138,6 +138,12 @@ in
       description = "Enable OBS Studio.";
     };
 
+    sopsEnable = mkOption {
+      type = types.bool;
+      default = true;
+      description = "Enable SOPS for secrets management.  New hosts need their pub key to be enrolled by an existing trusted host.";
+    };
+
     # Hyprland Settings
     # You can configure multiple monitors.
     # Inside the quotes, create a new line for each monitor.
