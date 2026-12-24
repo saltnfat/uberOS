@@ -17,7 +17,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dms = {
-      url = "github:AvengeMedia/DankMaterialShell/stable";
+      url = "github:duxlabs-dev/dux-shell/stable";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     firefox-addons = {
@@ -34,7 +34,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     maccel = {
-      url = "github:Gnarus-G/maccel";
+      #url = "github:Gnarus-G/maccel";
+      url = "github:chrisheib/maccel/fix/nixos-kernel-module-install";
       #inputs.nixpkgs.follows = "nixpkgs";
     };
     sops-nix = {

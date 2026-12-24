@@ -23,10 +23,12 @@ in
       enable = true;
       platform = "qtct";
     };
+    librewolf.enable = false;
   };
   # Styling Options
   stylix = {
     enable = true;
+    enableReleaseChecks = false;
     # schemes here https://tinted-theming.github.io/tinted-gallery/
     base16Scheme = "${pkgs.base16-schemes}/share/themes/catppuccin-mocha.yaml";
     #base16Scheme = "${pkgs.base16-schemes}/share/themes/atelier-dune-light.yaml";

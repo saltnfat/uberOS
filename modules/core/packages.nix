@@ -94,7 +94,7 @@
     s-tui # stress tester
     iftop # network monitoring
     iotop # disk io monitoring
-    nvtopPackages.full # gpu monitoring
+    nvtop # gpu monitoring
     wireshark # packet monitoring
     #clamav # antivirus
     sniffnet # user friendly network monitoring
