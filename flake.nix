@@ -41,6 +41,10 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    jovian = {
+      url = "github:Jovian-Experiments/Jovian-NixOS";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -49,6 +53,7 @@
       home-manager,
       lanzaboote,
       sops-nix,
+      jovian,
       ...
     }:
     let
@@ -79,6 +84,7 @@
             ./profiles
             lanzaboote.nixosModules.lanzaboote
             sops-nix.nixosModules.sops
+            jovian.nixosModules.default
           ];
         };
 

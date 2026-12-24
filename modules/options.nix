@@ -96,6 +96,12 @@ in
       description = "If true, will install gaming related packages and features.  Can save substantial time during install if this is disabled";
     };
 
+    steamOSExperience = mkOption {
+      type = types.bool;
+      default = false;
+      description = "If true, will enable Jovian-NixOS options to allow a steam OS/Deck like experience including booting into steam big picture mode";
+    };
+
     kdeEnable = mkOption {
       type = types.bool;
       default = false;
