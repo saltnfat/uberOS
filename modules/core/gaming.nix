@@ -17,7 +17,10 @@
       # lutris (optional)
 
       # Emulators
+      # TODO: try retroarch-free to see if it at least skips lengthy compiling requirement
+      # if not, select specific cores as shown here: https://nixos.wiki/wiki/RetroArch
       retroarch-full
+      retroarch-assets
 
       # Steam / Proton helpers
       protonup-qt

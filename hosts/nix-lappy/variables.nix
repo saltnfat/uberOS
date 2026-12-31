@@ -32,7 +32,7 @@ _: {
 
     shell = "zsh"; # Possible options: bash, zsh
 
-    gpuProfile = "amd";
+    gpuProfile = "amd-nvidia-hybrid";
 
     # Only if you set up an encrypted swap partition with LUKS
     # can find the part uuid using the command lsblk -no PARTUUID <device id e.g. /dev/nvme1n1p9>
