@@ -112,7 +112,7 @@ _: {
           position = \"auto\",
           scale    = 1.6,
           bitdepth = 10,
-          cm       = \"hdr\",
+          cm       = \"srgb\",
           sdrbrightness = \"1.15\",
           sdrsaturation = \"0.80\",
           vrr = 3,

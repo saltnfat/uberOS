@@ -7,3 +7,12 @@ creation_rules:
       - age:
           - *nix_deskstar
           - *nix_lappy
+  - path_regex: secrets/nix-deskstar/secrets.yaml$
+    key_groups:
+      - age:
+          - *nix_deskstar
+  - path_regex: secrets/nix-lappy/secrets.yaml$
+    key_groups:
+      - age:
+          - *nix_lappy
+
